@@ -1,0 +1,23 @@
+[project]
+name = "vision-agents-vision-guide"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+dependencies = [
+  "python-dotenv>=1.0",
+  "google-genai>=1.33.0",
+  "vision-agents",
+  "vision-agents-plugins-deepgram",
+  "vision-agents-plugins-elevenlabs",
+  "vision-agents-plugins-getstream",
+  "vision-agents-plugins-gemini",
+  "opencv-python>=4.8.0",
+  "ultralytics>=8.2.0",
+]
+
+[tool.uv.sources]
+"vision-agents" = { path = "../vision impared repo/Vision-Agents/agents-core", editable = true }
+"vision-agents-plugins-deepgram" = { path = "../vision impared repo/Vision-Agents/plugins/deepgram", editable = true }
+"vision-agents-plugins-elevenlabs" = { path = "../vision impared repo/Vision-Agents/plugins/elevenlabs", editable = true }
+"vision-agents-plugins-getstream" = { path = "../vision impared repo/Vision-Agents/plugins/getstream", editable = true }
+"vision-agents-plugins-gemini" = { path = "../vision impared repo/Vision-Agents/plugins/gemini", editable = true }
